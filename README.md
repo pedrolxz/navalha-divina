@@ -1,8 +1,8 @@
 # Navalha Divina
 
 ## Integrantes
-- Kauan
-- Pedro
+- Kauan Queiroz 
+- Pedro Tatagiba
 
 ## Tema
 Site de uma barbearia, com apresentação do negócio, lista de serviços e formulário de agendamento.
