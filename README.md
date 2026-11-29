@@ -2,7 +2,7 @@
 
 ## Integrantes
 - Kauan Queiroz 
-- Pedro Tatagiba
+- Pedro Lucas Tatagiba
 
 ## Tema
 Site de uma barbearia, com apresentação do negócio, lista de serviços e formulário de agendamento.
